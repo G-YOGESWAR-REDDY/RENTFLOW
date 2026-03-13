@@ -134,6 +134,7 @@ export default function ServiceDetailsPage() {
         startDate,
         endDate,
         totalPrice: totalAmount,
+        message,
         paymentScreenshot: finalScreenshotUrl,
         createdAt: new Date().toISOString(),
         status: 'Pending',

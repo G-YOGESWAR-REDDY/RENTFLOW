@@ -166,6 +166,14 @@ export function SeekerDashboard({ user }: { user: any }) {
                         {booking.phone && <p className="text-xs text-gray-400">Phone: {booking.phone}</p>}
                       </div>
                     </div>
+
+                    {booking.message && (
+                      <div className="bg-white/80 rounded-xl border border-orange-100 p-4">
+                        <p className="text-xs text-orange-400 uppercase tracking-wider font-bold mb-1.5">Your Message</p>
+                        <p className="text-sm text-gray-700 italic">"{booking.message}"</p>
+                      </div>
+                    )}
+
                     <div className="flex gap-3 flex-wrap">
                       <button
                         onClick={() => router.push('/messages')}

@@ -145,6 +145,16 @@ export default function RequestsPage() {
                   </div>
                 </div>
 
+                {/* Message from Seeker */}
+                {req.message && (
+                  <div className="mx-5 mb-4 p-4 bg-orange-50/50 rounded-2xl border border-orange-100/50">
+                    <p className="text-xs text-orange-400 uppercase tracking-wider font-bold mb-1.5 flex items-center gap-1.5">
+                      <MessageCircle size={12} /> Message from Seeker
+                    </p>
+                    <p className="text-sm text-gray-700 leading-relaxed italic">"{req.message}"</p>
+                  </div>
+                )}
+
                 {/* Payment Verification */}
                 <div className="mx-5 my-4 bg-blue-50 p-4 rounded-2xl border border-blue-100 flex items-center justify-between gap-3">
                   <div>
